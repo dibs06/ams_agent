@@ -1,0 +1,102 @@
+[
+    {
+        "ka_id": "KA_3",
+        "cluster_id": 3,
+        "rca_summary": "Most incidents in this cluster are related to Upstream microservice response time exceeding gateway timeout threshold due to downstream DB slowness. Common symptoms include repeated operational disruptions and service degradation.",
+        "remediation_steps": [
+            "1. Check upstream service health 2. Increase gateway timeout temporarily 3. Restart slow microservice 4. Investigate DB performance"
+        ],
+        "suggested_agents": [
+            "InfraOps Team",
+            "Application Support Team",
+            "Database Support Team"
+        ],
+        "validation_steps": [
+            "Verify service health",
+            "Check incident recurrence",
+            "Validate logs after remediation",
+            "Confirm system stability"
+        ],
+        "version": "1.0"
+    },
+    {
+        "ka_id": "KA_6",
+        "cluster_id": 6,
+        "rca_summary": "Most incidents in this cluster are related to Runaway process consuming excessive CPU due to infinite loop triggered by malformed input data. Common symptoms include repeated operational disruptions and service degradation.",
+        "remediation_steps": [
+            "1. Identify high CPU process using top 2. Kill runaway process 3. Analyse malformed input 4. Add input validation to application"
+        ],
+        "suggested_agents": [
+            "InfraOps Team",
+            "Application Support Team",
+            "Database Support Team"
+        ],
+        "validation_steps": [
+            "Verify service health",
+            "Check incident recurrence",
+            "Validate logs after remediation",
+            "Confirm system stability"
+        ],
+        "version": "1.0"
+    },
+    {
+        "ka_id": "KA_2",
+        "cluster_id": 2,
+        "rca_summary": "Most incidents in this cluster are related to Auth service pod crashed due to OOM kill. Kubernetes did not restart due to crash loop backoff. Common symptoms include repeated operational disruptions and service degradation.",
+        "remediation_steps": [
+            "1. Check pod status in Kubernetes 2. Force restart auth service pod 3. Increase memory limits 4. Review OOM kill logs"
+        ],
+        "suggested_agents": [
+            "InfraOps Team",
+            "Application Support Team",
+            "Database Support Team"
+        ],
+        "validation_steps": [
+            "Verify service health",
+            "Check incident recurrence",
+            "Validate logs after remediation",
+            "Confirm system stability"
+        ],
+        "version": "1.0"
+    },
+    {
+        "ka_id": "KA_7",
+        "cluster_id": 7,
+        "rca_summary": "Most incidents in this cluster are related to Unreleased object references in application code causing gradual heap exhaustion. Common symptoms include repeated operational disruptions and service degradation.",
+        "remediation_steps": [
+            "1. Take heap dump 2. Restart application server 3. Analyse heap dump for leak 4. Apply patch if available"
+        ],
+        "suggested_agents": [
+            "InfraOps Team",
+            "Application Support Team",
+            "Database Support Team"
+        ],
+        "validation_steps": [
+            "Verify service health",
+            "Check incident recurrence",
+            "Validate logs after remediation",
+            "Confirm system stability"
+        ],
+        "version": "1.0"
+    },
+    {
+        "ka_id": "KA_9",
+        "cluster_id": 9,
+        "rca_summary": "Most incidents in this cluster are related to Connection pool limit reached due to long-running queries and insufficient pool size. Common symptoms include repeated operational disruptions and service degradation.",
+        "remediation_steps": [
+            "1. Restart connection pool service 2. Kill long-running queries 3. Increase pool size 4. Monitor query performance"
+        ],
+        "suggested_agents": [
+            "InfraOps Team",
+            "Application Support Team",
+            "Database Support Team"
+        ],
+        "validation_steps": [
+            "Verify service health",
+            "Check incident recurrence",
+            "Validate logs after remediation",
+            "Confirm system stability"
+        ],
+        "version": "1.0"
+    }
+]
